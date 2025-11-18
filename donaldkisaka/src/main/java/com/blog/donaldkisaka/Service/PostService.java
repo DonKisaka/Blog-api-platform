@@ -121,7 +121,7 @@ public class PostService {
     public Page<Post> searchPublishedPosts(String keyword, Pageable pageable) {
         return postRepository.searchByTitleOrContentAndPublishedAndDeletedAtIsNull(
                 keyword, true, pageable
-        )
+        );
 
     }
 }
